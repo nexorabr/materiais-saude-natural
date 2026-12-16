@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Seus materiais · Saúde Natural</title>
+<meta name="theme-color" content="#f7f2e7">
+<style>
+  :root {
+    --fundo: #f7f2e7;
+    --cartao: #fffdf8;
+    --verde: #24452c;
+    --verde-escuro: #1a3320;
+    --vinho: #7a2420;
+    --texto: #2b2a26;
+    --suave: #5d5a52;
+    --linha: #e4dccb;
+  }
+  * { box-sizing: border-box; }
+  html { -webkit-text-size-adjust: 100%; }
+  body {
+    margin: 0;
+    background: var(--fundo);
+    color: var(--texto);
+    font: 20px/1.5 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  }
+  main { max-width: 560px; margin: 0 auto; padding: 36px 20px 48px; }
+  h1 {
+    font-family: Georgia, "Times New Roman", serif;
+    color: var(--verde);
+    font-size: 34px;
+    line-height: 1.15;
+    margin: 0 0 12px;
+  }
+  .intro { color: var(--suave); margin: 0 0 28px; font-size: 20px; }
+  ol { list-style: none; margin: 0; padding: 0; display: grid; gap: 18px; }
+  .item a {
+    display: grid;
+    grid-template-columns: 92px 1fr;
+    gap: 16px;
+    align-items: center;
+    background: var(--cartao);
+    border: 2px solid var(--linha);
+    border-radius: 18px;
+    padding: 16px;
+    color: inherit;
+    text-decoration: none;
+    -webkit-tap-highlight-color: transparent;
+  }
+  .item a:active { background: #f1ead9; border-color: var(--verde); }
+  .item a:focus-visible { outline: 4px solid var(--vinho); outline-offset: 3px; }
+  .item img {
+    width: 92px; height: 130px;
+    object-fit: cover;
+    border-radius: 6px;
+    box-shadow: 0 2px 8px rgba(40, 35, 20, .18);
+    display: block;
+  }
+  .num { color: var(--vinho); font-weight: 700; font-size: 17px; letter-spacing: .04em; }
+  .nome {
+    display: block;
+    font-family: Georgia, "Times New Roman", serif;
+    font-size: 23px;
+    line-height: 1.2;
+    font-weight: 700;
+    color: var(--texto);
+    margin: 2px 0 12px;
+  }
+  .botao {
+    display: inline-block;
+    background: var(--verde);
+    color: #fff;
+    font-weight: 700;
+    font-size: 20px;
+    padding: 12px 22px;
+    border-radius: 12px;
+    min-height: 52px;
+  }
+  .item a:active .botao { background: var(--verde-escuro); }
+  .ajuda {
+    margin-top: 32px;
+    padding: 20px;
+    border-radius: 16px;
+    background: #efe7d4;
+    font-size: 18px;
+    color: var(--texto);
+  }
+  .ajuda h2 { font-size: 20px; margin: 0 0 8px; color: var(--verde); }
+  .ajuda p { margin: 0 0 10px; }
+  .ajuda p:last-child { margin: 0; }
+  @media (max-width: 360px) {
+    .item a { grid-template-columns: 72px 1fr; gap: 12px; padding: 14px; }
+    .item img { width: 72px; height: 102px; }
+    .nome { font-size: 21px; }
+  }
+</style>
+</head>
+<body>
+<main>
+  <h1>Seus materiais chegaram</h1>
+  <p class="intro">Toque no material que quer ler. Ele abre na hora, sem precisar de cadastro nem de aplicativo.</p>
+
+  <ol>
+    <li class="item">
+      <a href="pdf/200-solucoes-naturais.pdf">
+        <img src="capa/200-solucoes-naturais.jpg" alt="" width="92" height="130">
+        <span>
+          <span class="num">MATERIAL 1</span>
+          <span class="nome">200 Soluções Naturais para Problemas do Dia a Dia</span>
+          <span class="botao">Abrir</span>
+        </span>
+      </a>
+    </li>
+    <li class="item">
+      <a href="pdf/guia-da-saude-natural.pdf">
+        <img src="capa/guia-da-saude-natural.jpg" alt="" width="92" height="130">
+        <span>
+          <span class="num">MATERIAL 2</span>
+          <span class="nome">O Guia da Saúde Natural</span>
+          <span class="botao">Abrir</span>
+        </span>
+      </a>
+    </li>
+    <li class="item">
+      <a href="pdf/cha-da-planta-bariatrica.pdf">
+        <img src="capa/cha-da-planta-bariatrica.jpg" alt="" width="92" height="130">
+        <span>
+          <span class="num">MATERIAL 3</span>
+          <span class="nome">Chá da Planta Bariátrica</span>
+          <span class="botao">Abrir</span>
+        </span>
+      </a>
+    </li>
+  </ol>
+
+  <section class="ajuda">
+    <h2>Dicas</h2>
+    <p><strong>Para voltar a este menu</strong>, toque na seta de voltar do celular ou do navegador.</p>
+    <p><strong>Guarde este link</strong> para ler de novo quando quiser.</p>
+  </section>
+</main>
+</body>
+</html>
